@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(5,1fr);
+    gap: 3px;
+    justify-content: center;
+    align-content: center;
+    padding: 0 10%;
+}
+.cell {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+}
+h2{
+    background-color: brown;
+    width: 100%;
+    text-align: center;
+    color: #fff;
+    padding: 10px;
+    letter-spacing: 40px;
+}
+.cell1 {
+    grid-column: 1/-1;
+}
+.cell2{
+    grid-column: 1/4;
+    grid-row: 2/4;
+    background-image: url('1.jfif');
+}
+.cell5{
+    flex-direction: column;
+    grid-column: 1/-1;
+   align-items: flex-start;
+   gap: 5px;
+
+}
+p{
+    font-size: 14px;
+    line-height: 1.1;
+}
+.cell3{
+    background-image: url('2.jfif');
+    background-position: center;
+}   
+.cell4{
+    background-image: url('3.jfif');
+    background-position: center;
+}
+.cell6{
+    background-image: url('4.jfif');
+    background-position: center;
+}
+.cell7{
+    background-image: url('7.jfif');
+    background-position: center;
+}
+.cell8{
+    background-image: url('5.jfif');
+    background-position: center;
+}
+.cell9{
+    background-image: url('6.jfif');
+    background-position: center;
+}
